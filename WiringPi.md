@@ -25,5 +25,11 @@ $ gpio readall
  +-----+-----+---------+------+---+-Model B1-+---+------+---------+-----+-----+
 ```
 
+On va brancher 3 LEDs blanches sur les sorties 7,8 et 9 (wPi).
+
+Les LEDs blanches prennent 3.2V et c'est ce qu'on a à la sortie du GPIO, donc pas de résistances.
+
+![pictures/LED.jpg](https://github.com/j-fremont/chicken-run/blob/master/pictures/LED.jpg)
+
 
 
