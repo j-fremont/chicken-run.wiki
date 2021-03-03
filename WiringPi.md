@@ -27,7 +27,11 @@ $ gpio readall
 
 On va brancher 3 LEDs blanches sur les sorties 7,8 et 9 (wPi).
 
-Les LEDs blanches prennent 3.2V et c'est ce qu'on a à la sortie du GPIO, donc pas de résistances.
+*The operating voltage of the GPIO pins is 3.3v with a maximum current draw of 16mA. This means that we can safely power one or two LEDs (Light Emitting Diodes) from a single GPIO pin, via a resistor.*
+
+
+
+
 
 ![pictures/LED.jpg](https://github.com/j-fremont/chicken-run/blob/master/pictures/LED.jpg)
 
