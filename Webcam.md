@@ -10,3 +10,8 @@ $ sudo raspi-config
 
 Aller dans Interfacing Options, Caméra et activer la caméra puis rebooter.
 
+Prendre une photo après 5 secondes.
+
+```
+$ raspistill -o image.jpg
+```
