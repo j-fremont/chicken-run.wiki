@@ -25,15 +25,16 @@ $ gpio readall
  +-----+-----+---------+------+---+-Model B1-+---+------+---------+-----+-----+
 ```
 
-On va brancher 3 LEDs blanches sur les sorties 7,8 et 9 (wPi).
-
 *The operating voltage of the GPIO pins is 3.3v with a maximum current draw of 16mA. This means that we can safely power one or two LEDs (Light Emitting Diodes) from a single GPIO pin, via a resistor.*
-
-
-
-
 
 ![pictures/LED.jpg](https://github.com/j-fremont/chicken-run/blob/master/pictures/LED.jpg)
 
+### Circuit d'alimentation des LEDs
+
+Tentative d'alimentation des LEDs directement à partir des GPIO du Raspberry (3.3V) : ne fonctionne pas. On va donc alimenter les LEDs sur le 5V du Raspberry, et contrôler la tension avec une transistor.
+
+Comme pour le circuit déjà réalisé dans le projet rpi-cooling.
+
+L'utilisation d'une résistance de 1.5k permet de limiter l'intensité à ~ 18mA dans les LEDs.
 
 
