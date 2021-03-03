@@ -1,1 +1,0 @@
-Première tentative avec une ancienne webcam.
