@@ -33,7 +33,7 @@ $ gpio readall
 
 Tentative d'alimentation des LEDs directement à partir des GPIO du Raspberry (3.3V) : Imax plutôt limité à 30mA apparemment, mais ne fonctionne pas.
 
-On va donc alimenter les LEDs sur le 5V du Raspberry (pas de limitation du Imax), et contrôler la tension avec une transistor. Comme pour le circuit déjà réalisé dans le projet rpi-cooling.
+On va donc alimenter les LEDs sur le 5V du Raspberry (pas de limitation du Imax), et contrôler la tension avec un transistor. Comme pour le circuit déjà réalisé dans le projet rpi-cooling.
 
 L'utilisation d'une résistance de 1.2k permet de limiter l'intensité dans les LEDs.
 
