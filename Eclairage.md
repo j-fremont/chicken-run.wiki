@@ -22,5 +22,5 @@ Tension max aux bornes d'une LED.
 
 Circuit réalisé avec une stripboard.
 
-![pictures/chicken-run.jpg](https://github.com/j-fremont/chicken-run/blob/master/pictures/chicken-run.jpg)
+![pictures/chicken-run.png](https://github.com/j-fremont/chicken-run/blob/master/pictures/chicken-run.png)
 
