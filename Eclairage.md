@@ -16,3 +16,11 @@ Duty cycle | I mesurée
 
 ![pictures/chicken-run_bb.jpg](https://github.com/j-fremont/chicken-run/blob/master/pictures/chicken-run_bb.jpg)
 
+Tension max aux bornes d'une LED.
+
+![pictures/LED.jpg](https://github.com/j-fremont/chicken-run/blob/master/pictures/LED.jpg)
+
+Circuit réalisé avec une stripboard.
+
+![pictures/chicken-run.jpg](https://github.com/j-fremont/chicken-run/blob/master/pictures/chicken-run.jpg)
+
