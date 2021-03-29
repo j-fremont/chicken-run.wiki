@@ -24,11 +24,20 @@ $ pip install picamera
 
 Côté Raspberry.
 ```
-$ raspivid -t 0 -l -o tcp://0.0.0.0:3333
+$ raspivid -t 0 -w 640 -h 360 -fps 25 -l -o tcp://0.0.0.0:3333
 ```
 
 Côté VLC.
 ```
 $ vlc tcp/h264://192.168.1.62:3333
 ```
+
+Ou alors, côté Raspberry.
+```
+$ sudo apt-get install vlc
+$ raspivid -o - -t 0 -hf -w 640 -h 360 -fps 25 | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554}' :demux=h264
+```
+
+Et ouvrir VLC, Média/Ouvrir un flux réseau... sur rtsp://192.168.1.62:8554/.
+
 
