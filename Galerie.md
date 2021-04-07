@@ -6,6 +6,10 @@ Le 20 mars 2021 à 18h43 : vous êtes filmé...
 
 ![pictures/image_20210320_17h43m43s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210320_17h43m43s.jpg)
 
+Le 7 avril 2021 à 9h36 : 0° dehors, moi je reste au chaud !
+
+![pictures/image_20210407_09h36m36s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210407_09h36m36s.jpg)
+
 ### Traitements
 
 Éclaircir et contraster l'image avec ImageMagik.
