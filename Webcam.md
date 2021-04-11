@@ -40,4 +40,9 @@ $ raspivid -o - -t 0 -hf -w 640 -h 360 -fps 25 | cvlc -vvv stream:///dev/stdin -
 
 Et ouvrir VLC, Média/Ouvrir un flux réseau... sur rtsp://192.168.1.62:8554/.
 
+Utilisation avec Python.
 
+```
+$ sudo apt-get install python-pip python-dev
+$ pip install picamera
+```
