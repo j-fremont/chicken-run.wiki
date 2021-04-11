@@ -24,3 +24,9 @@ Circuit réalisé avec une stripboard.
 
 ![pictures/chicken-run_stripboard.png](https://github.com/j-fremont/chicken-run/blob/master/pictures/chicken-run_stripboard.png)
 
+Utilisation avec Python.
+
+```
+$ sudo apt-get install python-pip python-dev
+$ sudo pip install RPi.GPIO
+```
