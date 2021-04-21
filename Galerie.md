@@ -10,7 +10,7 @@ Le 7 avril 2021 à 9h36 : 0° dehors, et début de la couvaison.
 
 ![pictures/image_20210407_09h36m36s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210407_09h36m36s.jpg)
 
-Le 19 avril 2021 à 15h32 : Naissance !
+Le 19 avril 2021 à 15h32 : naissance(s) !
 
 ![pictures/image_20210419_15h32m32s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210419_15h32m32s.jpg)
 
