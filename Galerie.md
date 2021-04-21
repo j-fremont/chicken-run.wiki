@@ -6,9 +6,13 @@ Le 20 mars 2021 à 18h43 : vous êtes filmé...
 
 ![pictures/image_20210320_17h43m43s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210320_17h43m43s.jpg)
 
-Le 7 avril 2021 à 9h36 : 0° dehors, moi je reste au chaud !
+Le 7 avril 2021 à 9h36 : 0° dehors, et début de la couvaison.
 
 ![pictures/image_20210407_09h36m36s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210407_09h36m36s.jpg)
+
+Le 19 avril 2021 à 15h32 : Naissance !
+
+![pictures/image_20210419_15h32m32s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210419_15h32m32s.jpg)
 
 ### Traitements
 
