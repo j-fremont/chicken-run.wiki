@@ -18,7 +18,11 @@ Le 21 avril 2021 à 18h44 : après deux jours.
 
 ![pictures/image_20210421_18h44m44s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210421_18h44m44s.jpg)
 
-Le 28 avril 2021 à 12h08 : ça grandit.
+Le 26 avril 2021 à 08h06 : ça grandit.
+
+![pictures/image_20210426_08h06m06s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210426_08h06m06s.jpg)
+
+Le 28 avril 2021 à 12h08 : on commence à manquer de place.
 
 ![pictures/image_20210428_12h08m08s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210428_12h08m08s.jpg)
 
