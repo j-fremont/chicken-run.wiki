@@ -26,6 +26,9 @@ Le 28 avril 2021 à 12h08 : on commence à manquer de place.
 
 ![pictures/image_20210428_12h08m08s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210428_12h08m08s.jpg)
 
+Le 3 mai 2021 à 11h15 : le grand départ approche.
+
+![pictures/image_20210503_11h15m15s.jpg](https://github.com/j-fremont/chicken-run/blob/master/galery/image_20210503_11h15m15s.jpg)
 
 ### Traitements
 
