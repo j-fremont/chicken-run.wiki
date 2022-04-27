@@ -1,6 +1,6 @@
 Sur https://crontab.guru/.
 
-Sur la raspberry.
+Sur le raspberry.
 
 ```
 $ crontab -e
