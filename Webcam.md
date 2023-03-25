@@ -27,6 +27,18 @@ Côté Raspberry.
 raspivid -t 0 -w 640 -h 360 -fps 25 -l -o tcp://0.0.0.0:3333
 ```
 
+ou Crontab.
+
+```
+$ crontab -e
+```
+
+Ajouter la ligne.
+
+```
+@reboot raspivid -t 0 -w 640 -h 360 -fps 25 -l -o tcp://0.0.0.0:3333
+```
+
 Côté VLC.
 ```
 vlc tcp/h264://192.168.1.62:3333
