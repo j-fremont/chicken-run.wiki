@@ -27,6 +27,9 @@ Circuit réalisé avec une stripboard.
 Utilisation avec Python.
 
 ```
-$ sudo apt-get install python-pip python-dev
-$ sudo pip install RPi.GPIO
+sudo apt-get install python-pip python-dev
+```
+
+```
+sudo pip install RPi.GPIO
 ```
