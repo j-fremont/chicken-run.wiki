@@ -1,7 +1,7 @@
 Flash Raspbian in a SD card.
 
 ```
-$ dd bs=4M if=2018-11-13-raspbian-stretch-lite.img of=/dev/sdb conv=fsync
+dd bs=4M if=2018-11-13-raspbian-stretch-lite.img of=/dev/sdb conv=fsync
 ```
 
 Pour ouvrir un SSH dès la première connexion, placer un fichier vide nommé *ssh* sur la partition boot.
@@ -22,11 +22,11 @@ network={
 Puis installer.
 
 ```
-$ sudo apt-get update
-$ sudo apt-get install git
-$ git clone ...
-$ sudo apt-get install python-pip
-$ pip install picamera
+sudo apt-get update
+sudo apt-get install git
+git clone ...
+sudo apt-get install python-pip
+pip install picamera
 ```
 
 Activer la caméra.
