@@ -1,7 +1,3 @@
-
-
-## Deuxième tentative avec une caméra Raspberry Pi.
-
 https://projects.raspberrypi.org/en/projects/getting-started-with-picamera.
 
 ```
@@ -30,7 +26,7 @@ raspivid -t 0 -w 640 -h 360 -fps 25 -l -o tcp://0.0.0.0:3333
 ou Crontab.
 
 ```
-$ crontab -e
+crontab -e
 ```
 
 Ajouter la ligne.
